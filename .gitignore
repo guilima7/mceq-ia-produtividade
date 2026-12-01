@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+/dados/brutos/*.csv
+/dados/limpos/*.csv
+.env
+.env.*
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db

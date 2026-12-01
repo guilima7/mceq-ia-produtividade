@@ -1,0 +1,17 @@
+{
+  "n_tarefas": 246,
+  "n_desenvolvedores": 16,
+  "n_sem_ia": 110,
+  "n_com_ia": 136,
+  "post_review_ausentes_imputados": 16,
+  "beta_log": 0.1726078150972447,
+  "se_cluster": 0.07980920634944447,
+  "p_bilateral": 0.03055997532929845,
+  "p_unilateral_h1_speedup": 0.9847200123353508,
+  "razao_tempo_ia_sem_ia": 1.1883999411634216,
+  "variacao_relativa": 0.18839994116342162,
+  "ic95_variacao_relativa": [
+    0.01631632582800524,
+    0.38962091257031695
+  ]
+}

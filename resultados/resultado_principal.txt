@@ -1,0 +1,22 @@
+RESULTADO PRINCIPAL
+Tarefas: 246
+Desenvolvedores: 16
+Sem IA: 110
+IA permitida: 136
+Post-review ausentes imputados: 16
+
+Regressão:
+log(tempo_total) ~ ai_treatment + log(tempo_previsto_sem_IA)
+Erros-padrão: cluster por desenvolvedor (aproximação normal)
+
+beta_IA = 0.172608
+p bilateral = 0.030560
+p unilateral para H1 (IA reduz tempo) = 0.984720
+razão de tempos = 1.188400
+variação relativa = 18.84%
+IC95% da variação = [1.63%, 38.96%]
+
+Interpretação:
+O tempo estimado com IA permitida é 18.8% maior, com IC95% de
+1.6% a 39.0%. A H1 prévia de redução de tempo não
+é suportada; o efeito estimado está na direção oposta.
